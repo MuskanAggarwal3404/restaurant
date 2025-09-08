@@ -5,8 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node scripts/schema.js",
-    "dev": "nodemon server.js"
+    "setup": "node scripts/schema.js",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +19,7 @@
     "dotenv": "^16.5.0",
     "express": "^5.1.0",
     "jose": "^6.0.11",
+    "jsonwebtoken": "^9.0.2",
     "node-appwrite": "^17.0.0",
     "nodemon": "^3.1.10",
     "razorpay": "^2.9.6"
